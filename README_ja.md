@@ -207,7 +207,7 @@ export DO_NOT_TRACK=1
 * [Open Model Zooデモ](https://github.com/openvinotoolkit/open_model_zoo/blob/master/demos/README.md) - 特定のディープラーニング推論シナリオを実装するためのテンプレートを提供するコンソールアプリケーション。これらのアプリケーションは、モデル推論のためのデータの前処理と後処理の方法を示し、処理パイプラインを整理します。
 * [oneAPIサンプル](https://github.com/oneapi-src/oneAPI-samples)リポジトリは、マルチアーキテクチャ環境でのoneAPIとそのツールキット（oneDNNなど）が提供するパフォーマンスと生産性を示しています。OpenVINO™ツールキットは、oneAPIを使用してディスクリートGPUを活用し、マルチアーキテクチャプログラミングのためのオープンプログラミングモデルを提供します。
 
-[![-----------------------------------------------------](https://user-images.githubusercontent.com/10940214/155750931-fc094349-b6ec-4e1f-9f9a-113e67941119.jpg)](#-contributors)
+[![-----------------------------------------------------](https://user-images.githubusercontent.com/10940214/155750931-fc094349-b6ec-4e1f-9f9a-113e67941119.jpg)](#-コントリビューター)
 <div id='-コントリビューター'></div>
 
 ## 🧑‍💻 コントリビューター
